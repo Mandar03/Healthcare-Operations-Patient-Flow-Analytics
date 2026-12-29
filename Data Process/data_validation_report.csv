@@ -1,0 +1,12 @@
+Dataset,Check,Result
+Appointments,Total appointment rows,20000
+Appointments,Unique AppointmentIDs,20000
+Appointments,Duplicate AppointmentIDs,0
+Appointments,Missing AppointmentIDs,0
+Appointments,Missing AppointmentDates,0
+Bed Occupancy,Total bed snapshots,11680
+Bed Occupancy,Duplicate bed snapshot keys,0
+Bed Occupancy,Missing snapshot dates,0
+Bed Occupancy,Invalid available-bed counts,0
+Bed Occupancy,Negative occupied-bed counts,0
+Bed Occupancy,Occupied beds exceeding available beds,0

@@ -1,0 +1,5 @@
+HospitalID,HospitalName,City,TotalAppointments,NoShowRatePercent,AverageWaitingMinutes,VisitsWaitingOver30Minutes,WeightedOccupancyPercent,TotalSnapshots
+3,North Valley Medical Centre,Delhi,4666,12.83,27.91,1301,70.97,2920
+1,Central City Hospital,Mumbai,6379,13.0,28.28,1848,70.71,2920
+4,Riverside Community Hospital,Bengaluru,4032,13.13,27.69,1093,70.85,2920
+2,Lakeside General Hospital,Pune,4923,13.49,27.77,1381,71.0,2920

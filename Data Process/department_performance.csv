@@ -1,0 +1,9 @@
+DepartmentID,DepartmentName,TotalAppointments,CompletedAppointments,NoShowAppointments,CancelledAppointments,NoShowRatePercent,ValidCompletedVisits,AverageWaitingMinutes,VisitsWaitingOver30Minutes
+106,Pediatrics,2517,1963,301,253,13.3,1960,26.08,618
+107,Ophthalmology,2488,1960,266,262,11.95,1958,26.29,649
+101,Cardiology,2530,2007,293,230,12.74,2003,34.1,986
+104,Dermatology,2470,1927,291,252,13.12,1924,25.84,601
+105,Neurology,2524,1978,316,230,13.78,1973,33.65,962
+108,Ent,2523,1967,278,278,12.38,1964,25.49,600
+102,Orthopedics,2474,1927,320,227,14.24,1926,25.66,597
+103,General Medicine,2474,1898,292,284,13.33,1894,26.19,610

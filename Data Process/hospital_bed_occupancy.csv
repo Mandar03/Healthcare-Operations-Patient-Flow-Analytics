@@ -1,0 +1,5 @@
+HospitalID,TotalSnapshots,TotalAvailableBeds,TotalOccupiedBeds,WeightedOccupancyPercent,HospitalName,City
+2,2920,61615,43744,71.0,Lakeside General Hospital,Pune
+3,2920,60983,43282,70.97,North Valley Medical Centre,Delhi
+4,2920,61221,43374,70.85,Riverside Community Hospital,Bengaluru
+1,2920,61084,43192,70.71,Central City Hospital,Mumbai
