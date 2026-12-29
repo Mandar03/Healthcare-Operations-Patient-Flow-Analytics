@@ -27,15 +27,20 @@ The goal is to transform operational data into actionable insights that can help
 
 ```text
 Healthcare-Operations-Patient-Flow-Analytics/
-├── data/
-│   ├── source/
-│   └── processed/
-├── sql/
-├── python/
-├── powerbi/
-├── screenshots/
 ├── README.md
-└── .gitignore
+├── .gitignore
+├── sql/
+│   └── healthcare_operations_patient_flow_analytics.sql
+├── python/
+│   ├── Healthcare_Analytics_Python_Code.ipynb
+│   └── README.md
+├── powerbi/
+│   ├── your Power BI report.pbix
+│   └── README.md
+├── Data Process/
+│   └── seven processed CSV files
+└── Dashboard Screenshots/
+    └── three dashboard screenshots
 ```
 
 ## Project Workflow
