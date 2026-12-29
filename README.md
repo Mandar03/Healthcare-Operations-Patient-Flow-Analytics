@@ -35,7 +35,7 @@ Healthcare-Operations-Patient-Flow-Analytics/
 │   ├── Healthcare_Analytics_Python_Code.ipynb
 │   └── README.md
 ├── powerbi/
-│   ├── your Power BI report.pbix
+│   ├── Healthcare Operations & Patient Flow Analytics Power BI Dashboard.pbix
 │   └── README.md
 ├── Data Process/
 │   └── seven processed CSV files
